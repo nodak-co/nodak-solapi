@@ -16,7 +16,7 @@ const EXAMPLE_PATH = join(SKILL_DIR, ".env.example");
 const NO_OPEN = process.argv.includes("--no-open");
 
 const FIELDS = [
-  { key: "SOLAPI_API_KEY", label: "API Key", where: "솔라피 콘솔 → 개발/연동 → API Key 관리" },
+  { key: "SOLAPI_API_KEY", label: "API Key", where: "솔라피 콘솔 → 개발 → API Key (봇이 `bash scripts/new-key-aside.sh`로 만들 수 있음)" },
   { key: "SOLAPI_API_SECRET", label: "API Secret", where: "API Key 만들 때 딱 한 번 보이는 값" },
   { key: "SOLAPI_SENDER", label: "발신번호", where: "솔라피 콘솔에 등록·인증한 내 번호 (숫자만)" },
 ];
@@ -151,7 +151,7 @@ try {
   if (/ip|허용|whitelist|forbidden|403/i.test(msg)) {
     const ip = await publicIp();
     console.error(
-      `\n👤 허용 IP 문제로 보여. 솔라피 콘솔 → API Key → 허용 IP에 이 머신 IP를 넣거나 [모든 IP 허용]으로 바꿔줘\n` +
+      `\n👤 허용 IP 문제로 보여(와이파이·회선이 바뀌면 생김). 봇이 \`bash scripts/new-key-aside.sh\`로 지금 IP 새 키를 만들어 갈아 끼우면 돼\n` +
         `   이 머신 공인 IP: ${ip ?? "(확인 실패 — 이 머신에서 https://ifconfig.me 열어보기)"}\n` +
         `   자세히: references/setup-guide.md`,
     );

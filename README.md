@@ -6,7 +6,7 @@
 
 봇에게 이렇게 말하면 된다:
 
-> nodak-solapi 스킬 설치해줘. `https://github.com/daht-mad/nodak-solapi`를 내 워크스페이스 `skills/nodak-solapi`에 clone하고, SKILL.md 읽고 솔라피 셋업 시작해줘.
+> nodak-solapi 스킬 설치해줘. `https://github.com/nodak-co/nodak-solapi`를 내 워크스페이스 `skills/nodak-solapi`에 clone하고, SKILL.md 읽고 솔라피 셋업 시작해줘.
 
 비공개 레포라 **초대받은 GitHub 계정**으로 로그인돼 있어야 받아진다.
 
